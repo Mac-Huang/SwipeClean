@@ -1,0 +1,604 @@
+{
+  "_type" : {
+    "_name" : "ActionsInvocationRecord"
+  },
+  "actions" : {
+    "_type" : {
+      "_name" : "Array"
+    },
+    "_values" : [
+      {
+        "_type" : {
+          "_name" : "ActionRecord"
+        },
+        "actionResult" : {
+          "_type" : {
+            "_name" : "ActionResult"
+          },
+          "coverage" : {
+            "_type" : {
+              "_name" : "CodeCoverageInfo"
+            },
+            "archiveRef" : {
+              "_type" : {
+                "_name" : "Reference"
+              },
+              "id" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "0~mgCqe6i1uL8jETlgDZVfr_P6uDo1jx7um2t_ElKa6ty4mmp81dVY564Q0NoYLo8PZS33urK-2cUwAwj5VNbDfw=="
+              }
+            },
+            "hasCoverageData" : {
+              "_type" : {
+                "_name" : "Bool"
+              },
+              "_value" : "true"
+            },
+            "reportRef" : {
+              "_type" : {
+                "_name" : "Reference"
+              },
+              "id" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "0~5DEZW-vrmXaVdimjrjGeNmhA_Hh0AAwa7F2JPtER5C41NmEvkLXqldiBDrs-W7WL3CVtuJG5LKdV1_Y_GTLRrA=="
+              }
+            }
+          },
+          "diagnosticsRef" : {
+            "_type" : {
+              "_name" : "Reference"
+            },
+            "id" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "0~13GXyt5lXkLknYzyQQ4BIK20i54vjhze5GfEfpNDEM9VtyWTsaG9gdIEqu7_iYPeXJiVS_868DgVn11CHn9-jA=="
+            }
+          },
+          "issues" : {
+            "_type" : {
+              "_name" : "ResultIssueSummaries"
+            },
+            "testFailureSummaries" : {
+              "_type" : {
+                "_name" : "Array"
+              },
+              "_values" : [
+                {
+                  "_type" : {
+                    "_name" : "TestFailureIssueSummary",
+                    "_supertype" : {
+                      "_name" : "IssueSummary"
+                    }
+                  },
+                  "documentLocationInCreatingWorkspace" : {
+                    "_type" : {
+                      "_name" : "DocumentLocation"
+                    },
+                    "concreteTypeName" : {
+                      "_type" : {
+                        "_name" : "String"
+                      },
+                      "_value" : "DVTTextDocumentLocation"
+                    },
+                    "url" : {
+                      "_type" : {
+                        "_name" : "String"
+                      },
+                      "_value" : "file:\/\/\/Users\/Patron\/Desktop\/develop\/SwipeClean\/SwipeClean\/SwipeCleanUITests\/SwipeCleanUITests.swift#EndingLineNumber=50&StartingLineNumber=50"
+                    }
+                  },
+                  "issueType" : {
+                    "_type" : {
+                      "_name" : "String"
+                    },
+                    "_value" : "Uncategorized"
+                  },
+                  "message" : {
+                    "_type" : {
+                      "_name" : "String"
+                    },
+                    "_value" : "failed - Summary sheet did not appear:\nAttributes: Application, 0x102240f50, pid: 82092, label: 'SwipeClean'\nElement subtree:\n →Application, 0x102240f50, pid: 82092, label: 'SwipeClean'\n    Window (Main), 0x102241070, {{0.0, 0.0}, {402.0, 874.0}}\n      Other, 0x102241430, {{0.0, 0.0}, {402.0, 874.0}}\n        Other, 0x102241550, {{0.0, 0.0}, {402.0, 874.0}}\n          Other, 0x102241190, {{0.0, 0.0}, {402.0, 874.0}}\n            Other, 0x1022412b0, {{0.0, 0.0}, {402.0, 874.0}}\n              Other, 0x102241670, {{0.0, 0.0}, {402.0, 874.0}}\n                Other, 0x102241790, {{0.0, 0.0}, {402.0, 874.0}}\n                  Other, 0x1022418b0, {{0.0, 0.0}, {402.0, 874.0}}\n                    Other, 0x1022419d0, {{0.0, 0.0}, {402.0, 874.0}}\n                      Other, 0x102241af0, {{0.0, 0.0}, {402.0, 874.0}}\n                        Other, 0x102241c10, {{0.0, 0.0}, {402.0, 874.0}}\n                          Other, 0x102241d30, {{0.0, 0.0}, {402.0, 874.0}}\n                            Other, 0x102241e50, {{0.0, 0.0}, {402.0, 874.0}}\n                              Other, 0x102241f70, {{0.0, 0.0}, {402.0, 874.0}}\n                                Other, 0x102242090, {{0.0, 0.0}, {402.0, 874.0}}\n                                  NavigationBar, 0x1022421b0, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Trash review'\n                                    StaticText, 0x1022422d0, {{16.0, 73.8}, {101.0, 20.3}}, label: 'Trash review'\n                                    Other, 0x1022423f0, {{210.0, 66.0}, {172.0, 36.0}}, label: 'control_select_none'\n                                      Other, 0x102242510, {{210.0, 66.0}, {172.0, 36.0}}\n                                        Button, 0x102242630, {{210.0, 66.0}, {172.0, 36.0}}, label: 'control_select_none'\n                                  Other, 0x102242750, {{0.0, 0.0}, {402.0, 874.0}}\n                                    Other, 0x102242870, {{0.0, 0.0}, {402.0, 874.0}}\n                                      Other, 0x102242990, {{0.0, 0.0}, {402.0, 874.0}}\n                                        Other, 0x102242ab0, {{0.0, 0.0}, {402.0, 874.0}}\n                                          ScrollView, 0x102242bd0, {{0.0, 0.0}, {402.0, 874.0}}\n                                            Other, 0x102242cf0, {{0.0, 0.0}, {402.0, 170.8}}\n                                            Other, 0x102242e10, {{0.0, 116.0}, {402.0, 785.0}}\n                                              Other, 0x102242f30, {{14.0, 130.0}, {374.0, 756.0}}, identifier: 'trashReview.grid'\n                                                Image, 0x102243050, {{16.0, 132.0}, {115.3, 115.3}}\n                                                Image, 0x102243170, {{105.0, 141.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102243290, {{143.3, 132.0}, {115.3, 115.3}}\n                                                Image, 0x1022433b0, {{232.3, 141.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x1022434d0, {{270.7, 132.0}, {115.3, 115.3}}\n                                                Image, 0x1022435f0, {{359.7, 141.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102243710, {{16.0, 259.3}, {115.3, 115.3}}\n                                                Image, 0x102243830, {{105.0, 268.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102243950, {{143.3, 259.3}, {115.3, 115.3}}\n                                                Image, 0x102243a70, {{232.3, 268.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102243b90, {{270.7, 259.3}, {115.3, 115.3}}\n                                                Image, 0x102243cb0, {{359.7, 268.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x10165b2a0, {{16.0, 386.7}, {115.3, 115.3}}\n                                                Image, 0x10165b3c0, {{105.0, 395.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x10165b4e0, {{143.3, 386.7}, {115.3, 115.3}}\n                                                Image, 0x102060e70, {{232.3, 395.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102063bc0, {{270.7, 386.7}, {115.3, 115.3}}\n                                                Image, 0x102063ce0, {{359.7, 395.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102063e00, {{16.0, 514.0}, {115.3, 115.3}}\n                                                Image, 0x102063f20, {{105.0, 523.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064040, {{143.3, 514.0}, {115.3, 115.3}}\n                                                Image, 0x102064160, {{232.3, 523.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064280, {{270.7, 514.0}, {115.3, 115.3}}\n                                                Image, 0x10165b600, {{359.7, 523.0}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102243dd0, {{16.0, 641.3}, {115.3, 115.3}}\n                                                Image, 0x102243ef0, {{105.0, 650.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102244010, {{143.3, 641.3}, {115.3, 115.3}}\n                                                Image, 0x1020644f0, {{232.3, 650.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064610, {{270.7, 641.3}, {115.3, 115.3}}\n                                                Image, 0x102064730, {{359.7, 650.3}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064850, {{16.0, 768.7}, {115.3, 115.3}}\n                                                Image, 0x102064970, {{105.0, 777.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064a90, {{143.3, 768.7}, {115.3, 115.3}}\n                                                Image, 0x102064bb0, {{232.3, 777.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                                Image, 0x102064cd0, {{270.7, 768.7}, {115.3, 115.3}}\n                                                Image, 0x102064df0, {{359.7, 777.7}, {17.0, 17.0}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected\n                                            Other, 0x102065110, {{0.0, 726.2}, {402.0, 147.8}}\n                                            Other, 0x102065230, {{0.0, 726.2}, {402.0, 147.8}}\n                                              Image, 0x102065350, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'\n                                              Other, 0x1020655d0, {{0.0, 726.2}, {402.0, 147.8}}\n                                                Other, 0x1020656f0, {{0.0, 726.2}, {402.0, 147.8}}\n                                              Other, 0x102065810, {{0.0, 726.2}, {402.0, 147.8}}\n                                                Other, 0x102065930, {{0.0, 726.2}, {402.0, 147.8}}\n                                                Other, 0x102065a50, {{0.0, 726.2}, {402.0, 147.8}}\n                                            Other, 0x102065b70, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%\n                                              Other, 0x102065c90, {{396.0, 119.0}, {3.0, 594.7}}\n                                            Other, 0x102065db0, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%\n                                              Other, 0x102065ed0, {{396.0, 119.0}, {3.0, 594.7}}\n                                  Other, 0x10165b720, {{0.0, 0.0}, {402.0, 874.0}}\n                                    Other, 0x10165b840, {{0.0, 0.0}, {402.0, 874.0}}\n                                      Other, 0x10165b960, {{0.0, 798.0}, {402.0, 76.0}}\n                                        Other, 0x10165ba80, {{130.3, 798.0}, {141.3, 48.0}}\n                                          Other, 0x10165bba0, {{130.3, 798.0}, {141.3, 48.0}}\n                                            Other, 0x10165bcc0, {{130.3, 798.0}, {0.0, 0.0}}\n                                              Other, 0x10165bde0, {{130.3, 798.0}, {141.3, 48.0}}\n                                                Other, 0x10165bf00, {{130.3, 798.0}, {141.3, 48.0}}\n                                                  Other, 0x10165c020, {{135.3, 804.0}, {131.3, 36.0}}\n                                                    Other, 0x10165c140, {{135.3, 804.0}, {131.3, 36.0}}\n                                                      Other, 0x10165c260, {{135.3, 804.0}, {131.3, 36.0}}, identifier: 'trash.deleteSelected', label: 'Delete 18 items'\n                                                        Other, 0x10165c380, {{135.3, 804.0}, {131.3, 36.0}}\n                                                          Button, 0x10165c4a0, {{135.3, 804.0}, {131.3, 36.0}}, identifier: 'trash.deleteSelected', label: 'Delete 18 items'\n                            Other, 0x10165c5c0, {{0.0, 0.0}, {402.0, 874.0}}\n                              Other, 0x102065ff0, {{0.0, 0.0}, {402.0, 874.0}}\n                Other, 0x102066110, {{0.0, 791.0}, {402.0, 83.0}}\n                  Other, 0x102066230, {{0.0, 0.0}, {402.0, 874.0}}\n                    TabBar, 0x102066350, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'\n                      Other, 0x102066470, {{21.0, 791.0}, {360.0, 62.0}}\n                        Other, 0x102066590, {{21.0, 791.0}, {104.5, 54.0}}\n                        Other, 0x1020666b0, {{21.0, 791.0}, {360.0, 62.0}}\n                          Button, 0x1020667d0, {{25.0, 795.0}, {104.5, 54.0}}, identifier: 'wand.and.stars', label: 'Clean'\n                            Image, 0x1020668f0, {{63.0, 800.7}, {29.0, 27.0}}, identifier: 'wand.and.sparkles', label: 'wand.and.sparkles'\n                          Button, 0x102066a10, {{107.5, 795.0}, {104.5, 54.0}}, identifier: 'trash', label: 'Trash Review', Selected\n                            Image, 0x102066b30, {{146.5, 799.0}, {25.7, 29.7}}, identifier: 'trash.fill', label: 'trash'\n                          Button, 0x102066c50, {{190.0, 795.0}, {104.5, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Stats'\n                            Image, 0x102066d70, {{226.0, 802.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'chart.bar.xaxis'\n                          Button, 0x102066e90, {{272.5, 795.0}, {104.5, 54.0}}, identifier: 'gearshape', label: 'Settings'\n                            Image, 0x102066fb0, {{310.5, 801.0}, {28.0, 28.0}}, identifier: 'gearshape.fill', label: 'gearshape.fill'\n                        Other, 0x1020670d0, {{107.5, 795.0}, {104.5, 54.0}}\n                          Other, 0x102107330, {{107.5, 795.0}, {104.3, 54.0}}\n                            Other, 0x102107450, {{107.5, 795.0}, {104.3, 54.0}}\n                              Other, 0x102107570, {{107.5, 795.0}, {104.3, 54.0}}\n                            Other, 0x102107690, {{107.5, 795.0}, {104.3, 54.0}}\n                              Other, 0x1021077b0, {{107.5, 795.0}, {104.3, 54.0}}\n                                Other, 0x1021078d0, {{107.5, 795.0}, {104.3, 54.0}}\n                                  Other, 0x1021079f0, {{107.5, 795.0}, {104.3, 54.0}}\n                                Other, 0x102107c50, {{107.5, 795.0}, {104.3, 54.0}}\n                              Other, 0x102107d70, {{107.5, 795.0}, {104.3, 54.0}}\n                  Other, 0x102107e90, {{0.0, 791.0}, {402.0, 83.0}}\n                    Other, 0x102107fb0, {{0.0, 791.0}, {402.0, 83.0}}\n                      Other, 0x1021080d0, {{0.0, 791.0}, {402.0, 83.0}}\n                        Other, 0x1021081f0, {{0.0, 791.0}, {402.0, 83.0}}\n                          Other, 0x102108310, {{0.0, 791.0}, {402.0, 83.0}}\n                            Other, 0x102108430, {{0.0, 791.0}, {402.0, 83.0}}\n                        Other, 0x102108550, {{0.0, 791.0}, {402.0, 83.0}}\n                          Other, 0x102108670, {{0.0, 791.0}, {402.0, 83.0}}\n    Window, 0x102108790, {{0.0, 0.0}, {402.0, 874.0}}\n      Other, 0x1021088b0, {{0.0, 0.0}, {402.0, 874.0}}\n        Other, 0x1021089d0, {{0.0, 0.0}, {402.0, 874.0}}\nPath to element:\n →Application, 0x102240f50, pid: 82092, label: 'SwipeClean'\nQuery chain:\n →Find: Target Application 'com.xuming.SwipeClean'\n  Output: {\n    Application, 0x102617b70, pid: 82092, label: 'SwipeClean'\n  }\n"
+                  },
+                  "testCaseName" : {
+                    "_type" : {
+                      "_name" : "String"
+                    },
+                    "_value" : "SwipeCleanUITests.testDuplicatesToSummaryFlow()"
+                  }
+                }
+              ]
+            }
+          },
+          "logRef" : {
+            "_type" : {
+              "_name" : "Reference"
+            },
+            "id" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "0~19wuPGFc3mtN1z2XV26YsmLy1DxROuR4wJ0LrMW9KfJr9M0tXm-LX9C728bVqfwtAbJFxvNsVIbydHJZVQWA0w=="
+            },
+            "targetType" : {
+              "_type" : {
+                "_name" : "TypeDefinition"
+              },
+              "name" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "ActivityLogSection"
+              }
+            }
+          },
+          "metrics" : {
+            "_type" : {
+              "_name" : "ResultMetrics"
+            },
+            "testsCount" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "15"
+            },
+            "testsFailedCount" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "1"
+            }
+          },
+          "resultName" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "action"
+          },
+          "status" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "failed"
+          },
+          "testsRef" : {
+            "_type" : {
+              "_name" : "Reference"
+            },
+            "id" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "0~WMHJSDmkoWDKURTCw42ApQv0ZT-4_t72uMGrsCM00-VagdE_hNpFNCG9n2ElKA2_RNVd68PqZnvdNV_ZOWWvAQ=="
+            },
+            "targetType" : {
+              "_type" : {
+                "_name" : "TypeDefinition"
+              },
+              "name" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "ActionTestPlanRunSummaries"
+              }
+            }
+          }
+        },
+        "buildResult" : {
+          "_type" : {
+            "_name" : "ActionResult"
+          },
+          "coverage" : {
+            "_type" : {
+              "_name" : "CodeCoverageInfo"
+            }
+          },
+          "issues" : {
+            "_type" : {
+              "_name" : "ResultIssueSummaries"
+            }
+          },
+          "logRef" : {
+            "_type" : {
+              "_name" : "Reference"
+            },
+            "id" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "0~h2i1yHnRzSR1R7lCX4QZo5tC4JGkkv64WSzmRbELT_Y18uf_jRxbJvSIUFgSacYB3aWD3znaBYIRmBnS3J-paQ=="
+            },
+            "targetType" : {
+              "_type" : {
+                "_name" : "TypeDefinition"
+              },
+              "name" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "ActivityLogSection"
+              }
+            }
+          },
+          "metrics" : {
+            "_type" : {
+              "_name" : "ResultMetrics"
+            }
+          },
+          "resultName" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "build"
+          },
+          "status" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "succeeded"
+          }
+        },
+        "endedTime" : {
+          "_type" : {
+            "_name" : "Date"
+          },
+          "_value" : "2025-10-22T00:32:05.856-0500"
+        },
+        "runDestination" : {
+          "_type" : {
+            "_name" : "ActionRunDestinationRecord"
+          },
+          "displayName" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "iPhone 17"
+          },
+          "localComputerRecord" : {
+            "_type" : {
+              "_name" : "ActionDeviceRecord"
+            },
+            "busSpeedInMHz" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "cpuCount" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "1"
+            },
+            "cpuKind" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "Apple M3"
+            },
+            "cpuSpeedInMHz" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "identifier" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "00008122-0011502236A1001C"
+            },
+            "isConcreteDevice" : {
+              "_type" : {
+                "_name" : "Bool"
+              },
+              "_value" : "true"
+            },
+            "logicalCPUCoresPerPackage" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "8"
+            },
+            "modelCode" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "Mac15,12"
+            },
+            "modelName" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "MacBook Air"
+            },
+            "modelUTI" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "com.apple.macbookair-13-2024"
+            },
+            "name" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "My Mac"
+            },
+            "nativeArchitecture" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "arm64e"
+            },
+            "operatingSystemVersion" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "26.0.1"
+            },
+            "operatingSystemVersionWithBuildNumber" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "26.0.1 (25A362)"
+            },
+            "physicalCPUCoresPerPackage" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "8"
+            },
+            "platformRecord" : {
+              "_type" : {
+                "_name" : "ActionPlatformRecord"
+              },
+              "identifier" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "com.apple.platform.macosx"
+              },
+              "userDescription" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "macOS"
+              }
+            },
+            "ramSizeInMegabytes" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "24576"
+            }
+          },
+          "targetArchitecture" : {
+            "_type" : {
+              "_name" : "String"
+            },
+            "_value" : "arm64"
+          },
+          "targetDeviceRecord" : {
+            "_type" : {
+              "_name" : "ActionDeviceRecord"
+            },
+            "busSpeedInMHz" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "cpuCount" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "cpuSpeedInMHz" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "identifier" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "52F883B0-B3A8-42EE-B8B9-4FA4DDE36843"
+            },
+            "isConcreteDevice" : {
+              "_type" : {
+                "_name" : "Bool"
+              },
+              "_value" : "true"
+            },
+            "logicalCPUCoresPerPackage" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "modelCode" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "iPhone18,3"
+            },
+            "modelName" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "iPhone 17"
+            },
+            "modelUTI" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "com.apple.com.apple.iphone-17-2"
+            },
+            "name" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "iPhone 17"
+            },
+            "nativeArchitecture" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "arm64"
+            },
+            "operatingSystemVersion" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "26.0"
+            },
+            "operatingSystemVersionWithBuildNumber" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "26.0 (23A343)"
+            },
+            "physicalCPUCoresPerPackage" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            },
+            "platformRecord" : {
+              "_type" : {
+                "_name" : "ActionPlatformRecord"
+              },
+              "identifier" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "com.apple.platform.iphonesimulator"
+              },
+              "userDescription" : {
+                "_type" : {
+                  "_name" : "String"
+                },
+                "_value" : "iOS Simulator"
+              }
+            },
+            "ramSizeInMegabytes" : {
+              "_type" : {
+                "_name" : "Int"
+              },
+              "_value" : "0"
+            }
+          },
+          "targetSDKRecord" : {
+            "_type" : {
+              "_name" : "ActionSDKRecord"
+            },
+            "identifier" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "iphonesimulator26.0"
+            },
+            "name" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "Simulator - iOS 26.0"
+            },
+            "operatingSystemVersion" : {
+              "_type" : {
+                "_name" : "String"
+              },
+              "_value" : "26.0"
+            }
+          }
+        },
+        "schemeCommandName" : {
+          "_type" : {
+            "_name" : "String"
+          },
+          "_value" : "Test"
+        },
+        "schemeTaskName" : {
+          "_type" : {
+            "_name" : "String"
+          },
+          "_value" : "BuildAndAction"
+        },
+        "startedTime" : {
+          "_type" : {
+            "_name" : "Date"
+          },
+          "_value" : "2025-10-22T00:28:59.389-0500"
+        },
+        "testPlanName" : {
+          "_type" : {
+            "_name" : "String"
+          },
+          "_value" : "SwipeClean"
+        },
+        "title" : {
+          "_type" : {
+            "_name" : "String"
+          },
+          "_value" : "Testing project SwipeClean with scheme SwipeClean"
+        }
+      }
+    ]
+  },
+  "issues" : {
+    "_type" : {
+      "_name" : "ResultIssueSummaries"
+    }
+  },
+  "metadataRef" : {
+    "_type" : {
+      "_name" : "Reference"
+    },
+    "id" : {
+      "_type" : {
+        "_name" : "String"
+      },
+      "_value" : "0~TtMoQyrafAqaCxCzSKxCpQfcD3e58FQ0G_QVrTzOW9TwpiRp3BX1pwUAUsBMdKuKbzI9tynK474tsH9-5Pd7QA=="
+    },
+    "targetType" : {
+      "_type" : {
+        "_name" : "TypeDefinition"
+      },
+      "name" : {
+        "_type" : {
+          "_name" : "String"
+        },
+        "_value" : "ActionsInvocationMetadata"
+      }
+    }
+  },
+  "metrics" : {
+    "_type" : {
+      "_name" : "ResultMetrics"
+    },
+    "testsCount" : {
+      "_type" : {
+        "_name" : "Int"
+      },
+      "_value" : "15"
+    },
+    "testsFailedCount" : {
+      "_type" : {
+        "_name" : "Int"
+      },
+      "_value" : "1"
+    },
+    "totalCoveragePercentage" : {
+      "_type" : {
+        "_name" : "Double"
+      },
+      "_value" : "0.6145318096537609"
+    }
+  }
+}

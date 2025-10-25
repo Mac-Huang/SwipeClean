@@ -1,0 +1,62 @@
+{
+  "configurations" : [
+    {
+      "id" : "F349B1DC-AF08-4B1D-9E48-5E9F7C3F21C3",
+      "name" : "UnitOnly",
+      "options" : {
+        "automaticMaxParallelTestWorkers" : false,
+        "maximumParallelWorkers" : 1,
+        "parallelTesting" : "none"
+      },
+      "testTargets" : [
+        {
+          "target" : {
+            "containerPath" : "container:SwipeClean/SwipeClean.xcodeproj",
+            "identifier" : "SwipeCleanTests",
+            "name" : "SwipeCleanTests"
+          }
+        }
+      ]
+    },
+    {
+      "id" : "B3DC6B9D-6DBA-4BA3-8892-D67F4FCD434B",
+      "name" : "UIOnly",
+      "options" : {
+        "automaticMaxParallelTestWorkers" : false,
+        "maximumParallelWorkers" : 1,
+        "parallelTesting" : "none"
+      },
+      "testTargets" : [
+        {
+          "target" : {
+            "containerPath" : "container:SwipeClean/SwipeClean.xcodeproj",
+            "identifier" : "SwipeCleanUITests",
+            "name" : "SwipeCleanUITests"
+          }
+        }
+      ]
+    }
+  ],
+  "defaultOptions" : {
+    "automaticMaxParallelTestWorkers" : false,
+    "maximumParallelWorkers" : 1,
+    "parallelTesting" : "none"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:SwipeClean/SwipeClean.xcodeproj",
+        "identifier" : "SwipeCleanTests",
+        "name" : "SwipeCleanTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:SwipeClean/SwipeClean.xcodeproj",
+        "identifier" : "SwipeCleanUITests",
+        "name" : "SwipeCleanUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

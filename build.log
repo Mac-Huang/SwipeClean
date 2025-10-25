@@ -1,0 +1,6 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -scheme SwipeClean -destination generic/platform=iOS build
+
+2025-10-21 21:20:45.847 xcodebuild[49829:4694752] Writing error result bundle to /var/folders/5h/y3pplk6x1b92n5szxc4y2wdh0000gq/T/ResultBundle_2025-21-10_21-20-0045.xcresult
+xcodebuild: error: The directory /Users/Patron/Desktop/develop/SwipeClean does not contain an Xcode project, workspace or package.
+

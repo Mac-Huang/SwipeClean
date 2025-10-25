@@ -1,0 +1,92 @@
+[
+  {
+    "localIdentifier": "clusterA-001",
+    "creationDate": "2024-05-01T09:00:00Z",
+    "mediaType": "photo",
+    "note": "Cluster A: baseline exposure reference"
+  },
+  {
+    "localIdentifier": "clusterA-002",
+    "creationDate": "2024-05-01T09:01:00Z",
+    "mediaType": "photo",
+    "note": "Cluster A: +5% brightness shift"
+  },
+  {
+    "localIdentifier": "clusterA-003",
+    "creationDate": "2024-05-01T09:02:00Z",
+    "mediaType": "photo",
+    "note": "Cluster A: +10% brightness shift"
+  },
+  {
+    "localIdentifier": "clusterA-004",
+    "creationDate": "2024-05-01T09:03:00Z",
+    "mediaType": "photo",
+    "note": "Cluster A: -5% brightness shift"
+  },
+  {
+    "localIdentifier": "clusterA-005",
+    "creationDate": "2024-05-01T09:04:00Z",
+    "mediaType": "photo",
+    "note": "Cluster A: -8% brightness shift"
+  },
+  {
+    "localIdentifier": "clusterB-001",
+    "creationDate": "2024-05-04T14:00:00Z",
+    "mediaType": "photo",
+    "note": "Cluster B: baseline crop reference"
+  },
+  {
+    "localIdentifier": "clusterB-002",
+    "creationDate": "2024-05-04T14:01:00Z",
+    "mediaType": "photo",
+    "note": "Cluster B: 3° clockwise rotation"
+  },
+  {
+    "localIdentifier": "clusterB-003",
+    "creationDate": "2024-05-04T14:02:00Z",
+    "mediaType": "photo",
+    "note": "Cluster B: 2° counter-clockwise rotation with top crop"
+  },
+  {
+    "localIdentifier": "clusterB-004",
+    "creationDate": "2024-05-04T14:03:00Z",
+    "mediaType": "photo",
+    "note": "Cluster B: 5% zoom-in crop"
+  },
+  {
+    "localIdentifier": "clusterC-001",
+    "creationDate": "2024-05-08T20:00:00Z",
+    "mediaType": "photo",
+    "note": "Cluster C: meme template with top caption"
+  },
+  {
+    "localIdentifier": "clusterC-002",
+    "creationDate": "2024-05-08T20:01:00Z",
+    "mediaType": "photo",
+    "note": "Cluster C: alternate caption text"
+  },
+  {
+    "localIdentifier": "clusterC-003",
+    "creationDate": "2024-05-08T20:02:30Z",
+    "mediaType": "photo",
+    "note": "Cluster C: inverted text color variant"
+  },
+  {
+    "localIdentifier": "sample-001",
+    "creationDate": "2024-03-14T12:00:00Z",
+    "mediaType": "photo",
+    "note": "Legacy beach photo placeholder"
+  },
+  {
+    "localIdentifier": "sample-002",
+    "creationDate": "2024-03-16T18:30:00Z",
+    "mediaType": "photo",
+    "note": "Legacy receipt placeholder for receipts filter"
+  },
+  {
+    "localIdentifier": "sample-003",
+    "creationDate": "2024-04-02T09:45:00Z",
+    "mediaType": "video",
+    "note": "Legacy family video placeholder"
+  }
+]
